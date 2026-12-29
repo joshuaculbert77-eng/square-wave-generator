@@ -46,10 +46,11 @@ Everything below is at 5 V with 10X probes on a FNIRSI 1014D, unless I say other
 
 At 1 kHz on the middle range:
 
-![Output at 1 kHz] <img width="800" height="480" alt="mid-1kHz" src="https://github.com/user-attachments/assets/6fe4db1b-bc71-4154-aeb1-36f76892225a" />
+ <img width="800" height="480" alt="mid-1kHz" src="https://github.com/user-attachments/assets/6fe4db1b-bc71-4154-aeb1-36f76892225a" />
 
 
-![Scope measurements at 1 kHz](images/scope/mid-1khz-measurements.jpg)
+<img width="1600" height="960" alt="mid-1khz-measurements" src="https://github.com/user-attachments/assets/a114c76c-efbf-4232-bdbc-a20e22099615" />
+
 
 | | |
 |---|---|
@@ -61,7 +62,8 @@ At 1 kHz on the middle range:
 
 This one shows the output (yellow) next to the voltage on the timing cap (blue), on the slow range. You can see the output flip every time the ramp hits the top or bottom:
 
-![Output and timing capacitor](images/scope/thresholds.png)
+<img width="800" height="480" alt="Thresholds" src="https://github.com/user-attachments/assets/57f3d11d-c1d1-41a2-866e-291d6dd17f24" />
+
 
 The ramp averages 2.49 V with 1.68 V peak to peak, so it goes from 1.65 V to 3.33 V. The top should be exactly twice the bottom (⅔ vs ⅓), and I got 2.02. Ignore the CH2 frequency reading in that screenshot. The scope miscounts on the slow ramp, and the real frequency is the 3.84 Hz on CH1.
 
