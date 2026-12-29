@@ -79,7 +79,25 @@ $$
 \frac{t_H}{t_L} = \frac{\ln\!\left(\frac{x-\tfrac{1}{3}}{x-\tfrac{2}{3}}\right)}{\ln 2}
 $$
 
-and plugging in $\frac{523\ \mu\text{s}}{467\ \mu\text{s}} = 1.12$ gives x ≈ 0.95. With a supply of about 5 V that's roughly 4.8 V, which is what the scope shows. The ESP32 measured 52.5% at 3.3 V, so it's not just a 5 V thing.
+and plugging in $\frac{523\ \mu\text{s}}{467\ \mu\text{s}} = 1.12$ gives x ≈ 0.95. With a supply of about 5 V that's 
+roughly 4.8 V, which is what the scope shows. The ESP32 measured 52.5% at 3.3 V, so it's not just a 5 V thing.
+
+### FFT 
+
+<img width="398" height="239" alt="fft" src="https://github.com/user-attachments/assets/6069d3f6-502b-4bbb-9494-9f490187c327" />
+
+
+This is the scope's FFT of the output at about 1 kHz. Purple is the spectrum and yellow is the signal. The peaks are evenly spaced, one every 1 kHz, so each one is a harmonic of the fundamental.
+
+A perfect 50% square wave only has odd harmonics (1, 3, 5 kHz and so on), and those are the tallest peaks here. The small peaks in between, at 2, 4 and 6 kHz, are even harmonics. They show up because my duty cycle is 52.8% instead of 50%. For a pulse wave with duty cycle D, the size of the nth harmonic goes like
+
+$$
+|c_n| \propto \frac{\left|\sin(n\pi D)\right|}{n}
+$$
+
+With D = 0.528 the 2nd harmonic comes out to about 9% of the fundamental, and at exactly 50% it would be zero. So the FFT shows the same LED loading problem as the duty cycle section, just from a different angle.
+
+The tallest peaks run off the top of the display, so I can't read their exact heights from this capture.
 
 ## ESP32 frequency meter
 
