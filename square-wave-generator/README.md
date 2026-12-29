@@ -46,7 +46,8 @@ Everything below is at 5 V with 10X probes on a FNIRSI 1014D, unless I say other
 
 At 1 kHz on the middle range:
 
-![Output at 1 kHz](images/scope/mid-1khz.png)
+![Output at 1 kHz] <img width="800" height="480" alt="mid-1kHz" src="https://github.com/user-attachments/assets/6fe4db1b-bc71-4154-aeb1-36f76892225a" />
+
 
 ![Scope measurements at 1 kHz](images/scope/mid-1khz-measurements.jpg)
 
